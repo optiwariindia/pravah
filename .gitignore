@@ -3,6 +3,8 @@
 .codex
 GEMINI.md
 roadmap.md
+*.env
+!.env.example
 docs/uml
 node_modules
 dist

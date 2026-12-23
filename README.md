@@ -66,6 +66,14 @@ export ADMIN_API_KEY="$(openssl rand -hex 32)"
 docker compose up --build pravah-go db
 ```
 
+Or generate a protected `.env` file once:
+
+```bash
+bash scripts/generate-env.sh
+set -a; source .env; set +a
+docker compose up --build pravah-go db
+```
+
 MongoDB is pinned to `9.0`. Override `MONGODB_DATA_PATH` to use a different
 persistent data directory:
 
